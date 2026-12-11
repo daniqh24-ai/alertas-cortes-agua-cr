@@ -1,0 +1,83 @@
+{
+  "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "auc": 0.5,
+    "n": 178
+  },
+  "random_forest_global": {
+    "precision": 0.763,
+    "recall": 0.865,
+    "f1": 0.811,
+    "auc": 0.907,
+    "n": 178
+  },
+  "ayA_esph_centralizados": {
+    "precision": 0.773,
+    "recall": 0.895,
+    "f1": 0.829,
+    "auc": 0.907,
+    "n": 123
+  },
+  "asadas_municipalidades_rural": {
+    "precision": 0.733,
+    "recall": 0.786,
+    "f1": 0.759,
+    "auc": 0.902,
+    "n": 55
+  },
+  "cv_5fold": {
+    "precision": [
+      0.73,
+      0.619,
+      0.69,
+      0.739,
+      0.707
+    ],
+    "recall": [
+      0.78,
+      0.65,
+      0.817,
+      0.864,
+      0.898
+    ],
+    "f1": [
+      0.754,
+      0.634,
+      0.748,
+      0.797,
+      0.791
+    ],
+    "roc_auc": [
+      0.868,
+      0.774,
+      0.913,
+      0.878,
+      0.905
+    ]
+  },
+  "cv_f1_mean": 0.745,
+  "cv_auc_mean": 0.868,
+  "confusion_matrix": {
+    "labels": [
+      "Normal",
+      "Crítico"
+    ],
+    "matrix": [
+      [
+        112,
+        14
+      ],
+      [
+        7,
+        45
+      ]
+    ]
+  },
+  "split_sizes": {
+    "train": 830,
+    "val": 178,
+    "test": 178
+  }
+}

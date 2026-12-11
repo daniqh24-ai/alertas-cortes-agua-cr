@@ -1,0 +1,84 @@
+{
+  "permutation_top5": [
+    {
+      "feature": "tipo_corte",
+      "importancia": 0.2874
+    },
+    {
+      "feature": "fin_no_especificado",
+      "importancia": 0.0449
+    },
+    {
+      "feature": "provincia",
+      "importancia": 0.0152
+    },
+    {
+      "feature": "horas_anticipacion",
+      "importancia": 0.0087
+    },
+    {
+      "feature": "longitud_descripcion",
+      "importancia": 0.0045
+    }
+  ],
+  "shap_top5": [
+    {
+      "feature": "cat__tipo_corte_Avería imprevista",
+      "importancia_media_abs": 0.1032
+    },
+    {
+      "feature": "cat__tipo_corte_Reparación de fuga",
+      "importancia_media_abs": 0.0819
+    },
+    {
+      "feature": "cat__tipo_corte_Falta de suministro en fuente",
+      "importancia_media_abs": 0.0714
+    },
+    {
+      "feature": "cat__tipo_corte_Mantenimiento programado",
+      "importancia_media_abs": 0.0513
+    },
+    {
+      "feature": "remainder__fin_no_especificado",
+      "importancia_media_abs": 0.0497
+    }
+  ],
+  "lime_ejemplo": {
+    "id_aviso": "AV-00571",
+    "probabilidad_critico": 0.975,
+    "factores": [
+      {
+        "condicion": "cat__tipo_corte_Falta de suministro en fuente > 0.00",
+        "contribucion": 0.2869
+      },
+      {
+        "condicion": "remainder__fin_no_especificado <= 0.00",
+        "contribucion": 0.2751
+      },
+      {
+        "condicion": "cat__tipo_corte_Avería imprevista <= 0.00",
+        "contribucion": -0.2179
+      },
+      {
+        "condicion": "cat__tipo_corte_Reparación de fuga <= 0.00",
+        "contribucion": 0.191
+      },
+      {
+        "condicion": "cat__tipo_corte_Mantenimiento programado <= 0.00",
+        "contribucion": 0.1239
+      },
+      {
+        "condicion": "cat__tipo_corte_Trabajo de mejora de red <= 0.00",
+        "contribucion": 0.0898
+      },
+      {
+        "condicion": "cat__operador_ASADAS <= 0.00",
+        "contribucion": -0.0522
+      },
+      {
+        "condicion": "1.10 < remainder__horas_anticipacion <= 2.10",
+        "contribucion": 0.0428
+      }
+    ]
+  }
+}
