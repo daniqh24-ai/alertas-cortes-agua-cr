@@ -1,6 +1,8 @@
 # Sistema de alertas de cortes de agua por zona en Costa Rica
 
-Proyecto final — curso Aseguramiento de la Calidad del Producto (ULACIT).
+Proyecto final
+Curso Aseguramiento de la Calidad del Producto
+ULACIT
 Grupo 6: Yostin Zuñiga Valencia, Antony Solis Jara, Daniela Quirós Hernández, Esteban Watkins Monge.
 
 ## Qué incluye este repo
